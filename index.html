@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afrin - Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Afrin</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div id="particles-js" class="particles-container"></div>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="animated-bg">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+            <div class="shape shape-6"></div>
+            <div class="shape shape-7"></div>
+            <div class="shape shape-8"></div>
+            <div class="floating-particles">
+                <div class="particle particle-1"></div>
+                <div class="particle particle-2"></div>
+                <div class="particle particle-3"></div>
+                <div class="particle particle-4"></div>
+                <div class="particle particle-5"></div>
+            </div>
+        </div>
+        <div class="wireframe-container">
+            <svg id="wireframesvg" viewBox="0 0 800 600">
+                <!-- Connection lines -->
+                <g id="lines" class="wireframe-lines">
+                    <line x1="100" y1="100" x2="700" y2="100" stroke="rgba(102, 126, 234, 0.7)" stroke-width="2" filter="url(#lineGlow)"/>
+                    <line x1="100" y1="100" x2="400" y2="500" stroke="rgba(102, 126, 234, 0.7)" stroke-width="2" filter="url(#lineGlow)"/>
+                    <line x1="700" y1="100" x2="400" y2="500" stroke="rgba(102, 126, 234, 0.7)" stroke-width="2" filter="url(#lineGlow)"/>
+                    <line x1="100" y1="100" x2="100" y2="500" stroke="rgba(102, 126, 234, 0.7)" stroke-width="2" filter="url(#lineGlow)"/>
+                    <line x1="700" y1="100" x2="700" y2="500" stroke="rgba(102, 126, 234, 0.7)" stroke-width="2" filter="url(#lineGlow)"/>
+                    <line x1="100" y1="500" x2="700" y2="500" stroke="rgba(102, 126, 234, 0.7)" stroke-width="2" filter="url(#lineGlow)"/>
+                    <line x1="100" y1="500" x2="400" y2="300" stroke="rgba(102, 126, 234, 0.7)" stroke-width="2" filter="url(#lineGlow)"/>
+                    <line x1="700" y1="500" x2="400" y2="300" stroke="rgba(102, 126, 234, 0.7)" stroke-width="2" filter="url(#lineGlow)"/>
+                </g>
+                <!-- SVG Filters -->
+                <defs>
+                    <filter id="lineGlow">
+                        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                <!-- Glowing nodes -->
+                <g id="nodes" class="wireframe-nodes">
+                    <circle cx="100" cy="100" r="8" class="node-point"/>
+                    <circle cx="700" cy="100" r="8" class="node-point"/>
+                    <circle cx="400" cy="500" r="8" class="node-point"/>
+                    <circle cx="100" cy="500" r="8" class="node-point"/>
+                    <circle cx="700" cy="500" r="8" class="node-point"/>
+                    <circle cx="400" cy="300" r="8" class="node-point"/>
+                    <circle cx="250" cy="250" r="7" class="node-point"/>
+                    <circle cx="550" cy="250" r="7" class="node-point"/>
+                </g>
+            </svg>
+            <!-- UX/UI Design Illustration -->
+            <svg id="designsvg" viewBox="0 0 500 600" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <filter id="designGlow">
+                        <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                    <linearGradient id="girlGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:rgba(102, 126, 234, 0.6);stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:rgba(159, 122, 234, 0.6);stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                
+                <!-- Background circle -->
+                <circle cx="250" cy="300" r="200" fill="rgba(102, 126, 234, 0.1)" filter="url(#designGlow)"/>
+                
+                <!-- Desk -->
+                <rect x="80" y="380" width="340" height="20" fill="rgba(102, 126, 234, 0.5)" rx="3" filter="url(#designGlow)"/>
+                <rect x="80" y="400" width="30" height="60" fill="rgba(102, 126, 234, 0.4)" rx="2"/>
+                <rect x="390" y="400" width="30" height="60" fill="rgba(102, 126, 234, 0.4)" rx="2"/>
+                
+                <!-- Laptop Screen -->
+                <rect x="150" y="200" width="200" height="130" fill="rgba(102, 126, 234, 0.3)" rx="5" filter="url(#designGlow)" stroke="rgba(102, 126, 234, 0.7)" stroke-width="2"/>
+                
+                <!-- Screen content - UI elements -->
+                <circle cx="200" cy="230" r="8" fill="rgba(240, 184, 62, 0.8)" filter="url(#designGlow)"/>
+                <circle cx="280" cy="230" r="8" fill="rgba(240, 184, 62, 0.8)" filter="url(#designGlow)"/>
+                <rect x="160" y="250" width="120" height="4" fill="rgba(240, 184, 62, 0.6)" rx="2" filter="url(#designGlow)"/>
+                <rect x="160" y="260" width="160" height="4" fill="rgba(240, 184, 62, 0.5)" rx="2" filter="url(#designGlow)"/>
+                
+                <!-- Keyboard -->
+                <rect x="140" y="330" width="220" height="40" fill="rgba(102, 126, 234, 0.3)" rx="3" filter="url(#designGlow)" stroke="rgba(102, 126, 234, 0.6)" stroke-width="1"/>
+                
+                <!-- Girl Head -->
+                <circle cx="250" cy="120" r="25" fill="url(#girlGradient)" filter="url(#designGlow)"/>
+                
+                <!-- Girl Hair -->
+                <path d="M 225 115 Q 225 90 250 85 Q 275 90 275 115" fill="rgba(102, 126, 234, 0.7)" filter="url(#designGlow)"/>
+                
+                <!-- Girl Body/Torso -->
+                <rect x="235" y="145" width="30" height="50" fill="url(#girlGradient)" rx="3" filter="url(#designGlow)"/>
+                
+                <!-- Left Arm -->
+                <line x1="235" y1="160" x2="180" y2="240" stroke="rgba(102, 126, 234, 0.6)" stroke-width="6" stroke-linecap="round" filter="url(#designGlow)"/>
+                
+                <!-- Right Arm -->
+                <line x1="265" y1="160" x2="320" y2="240" stroke="rgba(102, 126, 234, 0.6)" stroke-width="6" stroke-linecap="round" filter="url(#designGlow)"/>
+                
+                <!-- Left Hand -->
+                <circle cx="170" cy="250" r="7" fill="rgba(102, 126, 234, 0.7)" filter="url(#designGlow)"/>
+                
+                <!-- Right Hand -->
+                <circle cx="330" cy="250" r="7" fill="rgba(102, 126, 234, 0.7)" filter="url(#designGlow)"/>
+                
+                <!-- Legs -->
+                <line x1="240" y1="195" x2="225" y2="380" stroke="rgba(102, 126, 234, 0.5)" stroke-width="6" stroke-linecap="round" filter="url(#designGlow)"/>
+                <line x1="260" y1="195" x2="275" y2="380" stroke="rgba(102, 126, 234, 0.5)" stroke-width="6" stroke-linecap="round" filter="url(#designGlow)"/>
+                
+                <!-- Design elements - floating shapes -->
+                <circle cx="100" cy="150" r="15" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="2" filter="url(#designGlow)"/>
+                <circle cx="400" cy="180" r="12" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="2" filter="url(#designGlow)"/>
+                
+                <!-- Rotating tiny diamonds -->
+                <g class="rotating-diamond" style="transform-origin: 100px 280px; animation: rotateDiamond 4s linear infinite;">
+                    <polygon points="100,272 108,280 100,288 92,280" fill="none" stroke="rgba(240, 184, 62, 0.6)" stroke-width="1.5" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 130px 300px; animation: rotateDiamond 3.5s linear infinite;">
+                    <polygon points="130,293 136,300 130,307 124,300" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 70px 250px; animation: rotateDiamond 3s linear infinite;">
+                    <polygon points="70,243 77,250 70,257 63,250" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 385px 300px; animation: rotateDiamond 4.5s linear infinite;">
+                    <polygon points="385,288 396,300 385,312 374,300" fill="none" stroke="rgba(240, 184, 62, 0.6)" stroke-width="1.5" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 420px 280px; animation: rotateDiamond 3.8s linear infinite;">
+                    <polygon points="420,272 427,280 420,288 413,280" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 450px 320px; animation: rotateDiamond 4.2s linear infinite;">
+                    <polygon points="450,312 457,320 450,328 443,320" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 50px 320px; animation: rotateDiamond 3.5s linear infinite;">
+                    <polygon points="50,314 56,320 50,326 44,320" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 460px 260px; animation: rotateDiamond 4.8s linear infinite;">
+                    <polygon points="460,253 467,260 460,267 453,260" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 120px 240px; animation: rotateDiamond 4.3s linear infinite;">
+                    <polygon points="120,235 126,240 120,245 114,240" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 380px 250px; animation: rotateDiamond 3.9s linear infinite;">
+                    <polygon points="380,245 386,250 380,255 374,250" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 90px 340px; animation: rotateDiamond 4.6s linear infinite;">
+                    <polygon points="90,335 96,340 90,345 84,340" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                <g class="rotating-diamond" style="transform-origin: 410px 330px; animation: rotateDiamond 3.7s linear infinite;">
+                    <polygon points="410,325 416,330 410,335 404,330" fill="none" stroke="rgba(240, 184, 62, 0.5)" stroke-width="1" filter="url(#designGlow)"/>
+                </g>
+                
+                <!-- Design elements - lines -->
+                <line x1="80" y1="500" x2="180" y2="500" stroke="rgba(240, 184, 62, 0.4)" stroke-width="2" stroke-linecap="round" filter="url(#designGlow)"/>
+                <line x1="320" y1="520" x2="420" y2="520" stroke="rgba(240, 184, 62, 0.4)" stroke-width="2" stroke-linecap="round" filter="url(#designGlow)"/>
+            </svg>
+        </div>
+        <div class="home-content">
+            <div class="home-text">
+                <h1>Hi, I'm <span class="typing"></span></h1>
+                <p>Welcome to my personal portfolio. I'm passionate about creating beautiful and functional web applications.</p>
+                <a href="#contact" class="btn">Get In Touch</a>
+                <div class="social-links home-social">
+                    <a href="https://www.linkedin.com/in/shaik-afrin-b1a852326/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Shaikafrin00/Blog_templet_.git" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="https://www.hackerrank.com/profile/shaik_afrin0088" target="_blank" rel="noopener noreferrer"><i class="fab fa-hackerrank"></i></a>
+                    <a href="https://leetcode.com/u/shaikafrin000/" target="_blank" rel="noopener noreferrer"><i class="fas fa-code"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who I Am</h3>
+                    <p>I'm Afrin, a passionate web developer with expertise in front-end technologies. I love creating user-friendly and visually appealing websites that solve real-world problems.</p>
+                    <p>With a strong foundation in HTML, CSS, and JavaScript, I also have experience in Java and Python. I'm always eager to learn new technologies and tackle challenging projects.</p>
+                    <p>When I'm not coding, you can find me solving problems on LeetCode or exploring the latest trends in web development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2>My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5 skill-icon"></i>
+                    <h3 class="skill-name">HTML</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="95"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt skill-icon"></i>
+                    <h3 class="skill-name">CSS</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="90"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js-square skill-icon"></i>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="85"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-java skill-icon"></i>
+                    <h3 class="skill-name">Java</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="80"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python skill-icon"></i>
+                    <h3 class="skill-name">Python</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="75"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt skill-icon"></i>
+                    <h3 class="skill-name">Git</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="85"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-github skill-icon"></i>
+                    <h3 class="skill-name">GitHub</h3>
+                    <div class="progress-bar">
+                        <div class="progress" data-progress="80"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2>My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-code service-icon"></i>
+                    <h3>Web Development</h3>
+                    <p>I create responsive and dynamic websites using modern web technologies. From simple landing pages to complex web applications, I bring your ideas to life.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-palette service-icon"></i>
+                    <h3>Frontend Design</h3>
+                    <p>I design beautiful and intuitive user interfaces that provide excellent user experiences. My designs are both aesthetically pleasing and functionally sound.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt service-icon"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>I focus on creating user-centered designs that are easy to use and visually appealing. I conduct user research and create wireframes and prototypes.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-brain service-icon"></i>
+                    <h3>Problem Solving</h3>
+                    <p>With strong DSA skills, I excel at solving complex problems efficiently. I regularly practice on LeetCode and can help with algorithmic challenges and coding interviews.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-code fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Website</h3>
+                        <p>A responsive personal portfolio website built with HTML, CSS, and JavaScript. Features modern design, animations, and smooth scrolling.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-shopping-cart fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-commerce Platform</h3>
+                        <p>A full-stack e-commerce website with user authentication, product catalog, shopping cart, and payment integration.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-tasks fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>A productivity app for managing tasks and projects. Built with React and features drag-and-drop functionality.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line fa-3x"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Data Visualization Dashboard</h3>
+                        <p>An interactive dashboard for visualizing data using D3.js and Chart.js. Displays real-time data with beautiful charts.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume">
+        <div class="container">
+            <h2>Resume</h2>
+            <div class="resume-content">
+                <p>Download my resume to learn more about my experience, education, and skills.</p>
+                <a href="resume.pdf" download="Afrin_Resume.pdf" class="download-btn">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>shaik.afrin0088@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Tirupati</span>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/shaik-afrin-b1a852326/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Shaikafrin00/Blog_templet_.git" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                        <a href="https://www.hackerrank.com/profile/shaik_afrin0088" target="_blank" rel="noopener noreferrer"><i class="fab fa-hackerrank"></i></a>
+                        <a href="https://leetcode.com/u/shaikafrin000/" target="_blank" rel="noopener noreferrer"><i class="fas fa-code"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                    <div id="formMessage"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Afrin. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
